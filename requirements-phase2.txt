@@ -1,0 +1,5 @@
+mealpy @ git+https://github.com/thieu1995/mealpy.git@46b9850bdd6949a992372d03ed280b6302807d8d
+matplotlib>=3.1.3
+opfunu>=1.0.0
+tqdm>=4.66.0
+scikit-learn>=1.5

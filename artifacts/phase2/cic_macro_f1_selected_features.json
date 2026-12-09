@@ -1,0 +1,21 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "objective": "macro_f1",
+  "alpha": 0.9,
+  "seed": 2027,
+  "population_size": 8,
+  "epochs": 8,
+  "fitness": 0.14307629680069697,
+  "accuracy_on_search_validation_sample": 0.9410653570079335,
+  "macro_f1_on_search_validation_sample": 0.8490778666787747,
+  "error_rate_on_search_validation_sample": 0.05893464299206652,
+  "selected_feature_count": 5,
+  "total_feature_count": 69,
+  "selected_features": [
+    "Flow Duration",
+    "Fwd Packet Length Max",
+    "Bwd IAT Max",
+    "Bwd Header Length",
+    "Init Fwd Win Bytes"
+  ]
+}

@@ -1,0 +1,16 @@
+split,Label,count
+train,Normal,53877
+train,DoS,37089
+train,Probe,9768
+train,R2L,2624
+train,U2R,176
+validation,Normal,11545
+validation,DoS,7948
+validation,Probe,2093
+validation,R2L,562
+validation,U2R,38
+test,Normal,11545
+test,DoS,7948
+test,Probe,2093
+test,R2L,563
+test,U2R,38

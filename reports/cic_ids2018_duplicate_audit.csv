@@ -1,0 +1,11 @@
+file,rows,rows_retained_after_global_cleaning,duplicate_rows_removed_from_this_file
+Botnet-Friday-02-03-2018_TrafficForML_CICFlowMeter.parquet,771587,771587,0
+Bruteforce-Wednesday-14-02-2018_TrafficForML_CICFlowMeter.parquet,619346,619346,0
+DDoS1-Tuesday-20-02-2018_TrafficForML_CICFlowMeter.parquet,954846,942834,12012
+DDoS2-Wednesday-21-02-2018_TrafficForML_CICFlowMeter.parquet,561396,561396,0
+DoS1-Thursday-15-02-2018_TrafficForML_CICFlowMeter.parquet,794812,737158,57654
+DoS2-Friday-16-02-2018_TrafficForML_CICFlowMeter.parquet,591873,591873,0
+Infil1-Wednesday-28-02-2018_TrafficForML_CICFlowMeter.parquet,456873,420123,36750
+Infil2-Thursday-01-03-2018_TrafficForML_CICFlowMeter.parquet,249170,229436,19734
+Web1-Thursday-22-02-2018_TrafficForML_CICFlowMeter.parquet,830224,745145,85079
+Web2-Friday-23-02-2018_TrafficForML_CICFlowMeter.parquet,829405,730223,99182

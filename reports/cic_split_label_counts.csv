@@ -1,0 +1,46 @@
+split,Label,count
+train,Benign,3516294
+train,DDoS attacks-LOIC-HTTP,402755
+train,DDOS attack-HOIC,139203
+train,DoS attacks-Hulk,101639
+train,Bot,101174
+train,Infilteration,79673
+train,SSH-Bruteforce,65834
+train,DoS attacks-GoldenEye,28984
+train,DoS attacks-Slowloris,6936
+train,DDOS attack-LOIC-UDP,1211
+train,Brute Force -Web,387
+train,Brute Force -XSS,160
+train,SQL Injection,59
+train,DoS attacks-SlowHTTPTest,38
+train,FTP-BruteForce,37
+validation,Benign,753492
+validation,DDoS attacks-LOIC-HTTP,86304
+validation,DDOS attack-HOIC,29829
+validation,DoS attacks-Hulk,21780
+validation,Bot,21680
+validation,Infilteration,17073
+validation,SSH-Bruteforce,14107
+validation,DoS attacks-GoldenEye,6211
+validation,DoS attacks-Slowloris,1486
+validation,DDOS attack-LOIC-UDP,259
+validation,Brute Force -Web,83
+validation,Brute Force -XSS,34
+validation,SQL Injection,13
+validation,DoS attacks-SlowHTTPTest,9
+validation,FTP-BruteForce,8
+test,Benign,753492
+test,DDoS attacks-LOIC-HTTP,86305
+test,DDOS attack-HOIC,29829
+test,DoS attacks-Hulk,21780
+test,Bot,21681
+test,Infilteration,17073
+test,SSH-Bruteforce,14107
+test,DoS attacks-GoldenEye,6211
+test,DoS attacks-Slowloris,1486
+test,DDOS attack-LOIC-UDP,260
+test,Brute Force -Web,83
+test,Brute Force -XSS,34
+test,SQL Injection,12
+test,FTP-BruteForce,8
+test,DoS attacks-SlowHTTPTest,8

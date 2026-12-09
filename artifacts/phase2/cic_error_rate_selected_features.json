@@ -1,0 +1,22 @@
+{
+  "dataset": "CSE-CIC-IDS2018",
+  "objective": "error_rate",
+  "alpha": 0.9,
+  "seed": 2026,
+  "population_size": 8,
+  "epochs": 8,
+  "fitness": 0.06003679308815553,
+  "accuracy_on_search_validation_sample": 0.9429542878730639,
+  "macro_f1_on_search_validation_sample": 0.8443709275852721,
+  "error_rate_on_search_validation_sample": 0.0570457121269361,
+  "selected_feature_count": 6,
+  "total_feature_count": 69,
+  "selected_features": [
+    "Flow IAT Std",
+    "Bwd Header Length",
+    "RST Flag Count",
+    "Avg Fwd Segment Size",
+    "Subflow Bwd Bytes",
+    "Init Fwd Win Bytes"
+  ]
+}

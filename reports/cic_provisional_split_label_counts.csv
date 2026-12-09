@@ -1,0 +1,29 @@
+split,file,Label,count
+train,Botnet-Friday-02-03-2018_TrafficForML_CICFlowMeter.parquet,Benign,627052
+train,Botnet-Friday-02-03-2018_TrafficForML_CICFlowMeter.parquet,Bot,144535
+train,Bruteforce-Wednesday-14-02-2018_TrafficForML_CICFlowMeter.parquet,Benign,525245
+train,Bruteforce-Wednesday-14-02-2018_TrafficForML_CICFlowMeter.parquet,SSH-Bruteforce,94048
+train,Bruteforce-Wednesday-14-02-2018_TrafficForML_CICFlowMeter.parquet,FTP-BruteForce,53
+train,DoS1-Thursday-15-02-2018_TrafficForML_CICFlowMeter.parquet,Benign,743498
+train,DoS1-Thursday-15-02-2018_TrafficForML_CICFlowMeter.parquet,DoS attacks-GoldenEye,41406
+train,DoS1-Thursday-15-02-2018_TrafficForML_CICFlowMeter.parquet,DoS attacks-Slowloris,9908
+train,DDoS1-Tuesday-20-02-2018_TrafficForML_CICFlowMeter.parquet,DDoS attacks-LOIC-HTTP,575364
+train,DDoS1-Tuesday-20-02-2018_TrafficForML_CICFlowMeter.parquet,Benign,379482
+train,Web1-Thursday-22-02-2018_TrafficForML_CICFlowMeter.parquet,Benign,829883
+train,Web1-Thursday-22-02-2018_TrafficForML_CICFlowMeter.parquet,Brute Force -Web,228
+train,Web1-Thursday-22-02-2018_TrafficForML_CICFlowMeter.parquet,Brute Force -XSS,79
+train,Web1-Thursday-22-02-2018_TrafficForML_CICFlowMeter.parquet,SQL Injection,34
+train,Infil2-Thursday-01-03-2018_TrafficForML_CICFlowMeter.parquet,Benign,187136
+train,Infil2-Thursday-01-03-2018_TrafficForML_CICFlowMeter.parquet,Infilteration,62034
+validation,DoS2-Friday-16-02-2018_TrafficForML_CICFlowMeter.parquet,Benign,446619
+validation,DoS2-Friday-16-02-2018_TrafficForML_CICFlowMeter.parquet,DoS attacks-Hulk,145199
+validation,DoS2-Friday-16-02-2018_TrafficForML_CICFlowMeter.parquet,DoS attacks-SlowHTTPTest,55
+validation,Web2-Friday-23-02-2018_TrafficForML_CICFlowMeter.parquet,Benign,828864
+validation,Web2-Friday-23-02-2018_TrafficForML_CICFlowMeter.parquet,Brute Force -Web,340
+validation,Web2-Friday-23-02-2018_TrafficForML_CICFlowMeter.parquet,Brute Force -XSS,150
+validation,Web2-Friday-23-02-2018_TrafficForML_CICFlowMeter.parquet,SQL Injection,51
+test,DDoS2-Wednesday-21-02-2018_TrafficForML_CICFlowMeter.parquet,Benign,360805
+test,DDoS2-Wednesday-21-02-2018_TrafficForML_CICFlowMeter.parquet,DDOS attack-HOIC,198861
+test,DDoS2-Wednesday-21-02-2018_TrafficForML_CICFlowMeter.parquet,DDOS attack-LOIC-UDP,1730
+test,Infil1-Wednesday-28-02-2018_TrafficForML_CICFlowMeter.parquet,Benign,400424
+test,Infil1-Wednesday-28-02-2018_TrafficForML_CICFlowMeter.parquet,Infilteration,56449

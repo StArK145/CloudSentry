@@ -1,0 +1,11 @@
+file,rows_checked,missing_cells,infinite_numeric_cells
+Botnet-Friday-02-03-2018_TrafficForML_CICFlowMeter.parquet,771587,0,0
+Bruteforce-Wednesday-14-02-2018_TrafficForML_CICFlowMeter.parquet,619346,0,0
+DDoS1-Tuesday-20-02-2018_TrafficForML_CICFlowMeter.parquet,954846,0,0
+DDoS2-Wednesday-21-02-2018_TrafficForML_CICFlowMeter.parquet,561396,0,0
+DoS1-Thursday-15-02-2018_TrafficForML_CICFlowMeter.parquet,794812,0,0
+DoS2-Friday-16-02-2018_TrafficForML_CICFlowMeter.parquet,591873,0,0
+Infil1-Wednesday-28-02-2018_TrafficForML_CICFlowMeter.parquet,456873,0,0
+Infil2-Thursday-01-03-2018_TrafficForML_CICFlowMeter.parquet,249170,0,0
+Web1-Thursday-22-02-2018_TrafficForML_CICFlowMeter.parquet,830224,0,0
+Web2-Friday-23-02-2018_TrafficForML_CICFlowMeter.parquet,829405,0,0

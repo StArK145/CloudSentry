@@ -1,0 +1,12 @@
+# Source datasets and large generated arrays are stored locally.
+datasets/
+artifacts/*.npy
+artifacts/**/*.npy
+artifacts/*.npz
+artifacts/*.parquet
+artifacts/*.joblib
+
+# Keep compact preprocessing metadata and reports under version control.
+__pycache__/
+*.py[cod]
+.venv/
